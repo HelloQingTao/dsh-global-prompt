@@ -62,21 +62,23 @@
 .editor {
   width: 100%;
   box-sizing: border-box;
-  min-height: 240px;
+  height: 48vh;
+  min-height: 320px;
   resize: vertical;
-  border: 1px solid var(--dsw-alias-border-l2);
-  border-radius: 8px;
-  padding: 8px 10px;
-  background: var(--dsw-alias-bg-layer-1);
+  border: none;
+  border-radius: 0;
+  padding: 4px 0;
+  background: transparent;
   color: var(--dsw-alias-label-primary);
   font-family: var(--ds-font-family-code);
   font-size: 13px;
   line-height: 20px;
+  /* 文案对比度守卫: 中性墨影, 不加亮色光晕; 文字颜色取自 label token 自动随明暗主题 */
+  text-shadow: 0 0 1px rgba(0, 0, 0, 0.38), 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
 .editor:focus {
   outline: none;
-  border-color: var(--dsw-alias-brand-primary);
 }
 
 .editor::placeholder {
